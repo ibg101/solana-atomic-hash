@@ -1,0 +1,13 @@
+[package]
+name = "solana-atomic-hash"
+version = "0.1.0"
+edition = "2024"
+description = "A lock-free atomic wrapper for Solana Hash, enabling thread-safe concurrent load and store operations."
+readme = "README.md"
+repository = "https://github.com/ibg101/solana-atomic-hash"
+license = "MIT OR Apache-2.0"
+keywords = ["solana", "solana-atomic", "solana-hash", "solana-atomic-hash", "atomic"]
+authors = ["Ivan Bets <ivan.bets17@gmail.com>"]
+
+[dependencies]
+solana-hash = "3.0.0"
